@@ -1,0 +1,101 @@
+/* Custom styles for Tech Glossary */
+
+/* Smooth transitions for search input */
+#search-input {
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+/* Custom scrollbar for better UX (optional) */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Smooth fade-in animation for glossary entries */
+.glossary-entry {
+    animation: fadeIn 0.3s ease-in;
+    /* Compact, accessible styling */
+    min-height: fit-content;
+}
+
+/* Executive Review: Term/Title - Highly scannable, distinct */
+.glossary-entry h3 {
+    margin-bottom: 0.625rem;
+    font-size: 1.125rem;
+    line-height: 1.35;
+    font-weight: 700; /* Bolder for executive scanning */
+    color: #111827;
+    letter-spacing: -0.015em; /* Tighter for professional look */
+    /* Visual distinction for quick scanning */
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 0.5rem;
+}
+
+/* Executive Review: Description - Easy to scan, secondary */
+.glossary-entry p {
+    margin-bottom: 0.875rem;
+    font-size: 0.875rem;
+    line-height: 1.65; /* Slightly more relaxed for readability */
+    color: #4b5563; /* Slightly lighter for hierarchy */
+    /* Better paragraph spacing for scanning */
+    text-align: left;
+}
+
+/* Tag container - Executive review: clearly separated */
+.glossary-entry > div:last-child {
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid #f3f4f6;
+}
+
+/* Executive Review: Tags - Distinct, scannable labels */
+.glossary-entry .tag-badge {
+    padding: 0.3125rem 0.6875rem;
+    font-size: 0.6875rem;
+    line-height: 1.4;
+    border-radius: 0.25rem;
+    transition: all 0.15s ease;
+    outline: none;
+    /* Executive review: tags should stand out but not dominate */
+    font-weight: 600;
+    letter-spacing: 0.025em;
+}
+
+.glossary-entry .tag-badge:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.glossary-entry .tag-badge:focus-visible {
+    outline: 2px solid #3b82f6;
+    outline-offset: 2px;
+}
+
+/* Ensure proper spacing hierarchy */
+.glossary-entry > * + * {
+    margin-top: 0;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+

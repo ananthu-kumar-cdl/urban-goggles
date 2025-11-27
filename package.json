@@ -1,0 +1,19 @@
+{
+  "name": "urban-goggles",
+  "version": "1.0.0",
+  "description": "Tech Glossary Micro-Site",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "glossary.js"
+    ]
+  }
+}
+
